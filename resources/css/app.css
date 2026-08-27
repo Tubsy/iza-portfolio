@@ -3,9 +3,20 @@
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
-@theme static {
+:root {
+    --background: #fefbfc;
+    --text: #1f0a10;
+}
 
+@theme inline {
     --color-primary: oklch(81.1% 0.103 124.2);
     --color-secondary: #ffccdf;
     --color-accent: #b2f5fe;
+}
+
+@layer base {
+    body {
+        background: var(--background);
+        color: var(--text);
+    }
 }
