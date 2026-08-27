@@ -8,4 +8,8 @@
         Instrument Sans, ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+
+    --color-primary: #b3cd82;
+    --color-secondary: #ffccdf;
+    --color-accent: #b2f5fe;
 }
