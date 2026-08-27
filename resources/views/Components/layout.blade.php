@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth scroll-pt-18">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     @vite('resources/css/app.css')
+    <link rel="icon" href="https://file.garden/akKwbN_l8hKnlUCW/Iza%20website/icon.webp">
 
     {{-- This is needed for mobile to work, however thinking of not including the mobile drop down? --}}
     <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
@@ -28,14 +29,14 @@
 {{--                </button>--}}
 {{--            </div>--}}
             <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
-                <div class="flex shrink-0 items-center">
-                    <img src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500" alt="Your Company" class="h-8 w-auto" />
+                <div class="flex items-center">
+                    <img src="https://file.garden/akKwbN_l8hKnlUCW/Iza%20website/icon.webp" alt="Logo" class="h-10 w-auto rounded-full border-2 border-white" />
                 </div>
                 <div class="hidden sm:ml-6 sm:block">
                     <div class="flex space-x-4">
                         <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                        <a href="#home" aria-current="page" class="rounded-md px-3 py-2 text-sm font-medium text-white">Dashboard</a>
-                        <a href="#test" class="rounded-md px-3 py-2 text-sm font-medium text-white hover:bg-white/10">Test</a>
+                        <a href="#home" aria-current="page" class="rounded-md px-3 py-2 text-base font-medium text-white hover:bg-white/10">Dashboard</a>
+                        <a href="#test" class="rounded-md px-3 py-2 text-base font-medium text-white hover:bg-white/10">Test</a>
                     </div>
                 </div>
             </div>

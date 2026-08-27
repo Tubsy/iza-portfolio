@@ -1,8 +1,9 @@
 <x-layout>
-    <section id="home" class="scroll-mt-16">ello</section>
+    <section id="home" class="">ello</section>
     this stuff here
 
     <div class="h-1000"></div>
-    <section id="test" class="scroll-mt-16">test</section>
+
+    <section id="test" class="">test</section>
     blablabla
 </x-layout>
