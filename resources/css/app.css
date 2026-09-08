@@ -4,7 +4,6 @@
 @source '../../storage/framework/views/*.php';
 
 :root {
-    --background: #fefbfc;
     --text: #1f0a10;
 }
 
@@ -12,11 +11,16 @@
     --color-primary: oklch(81.1% 0.103 124.2);
     --color-secondary: #ffccdf;
     --color-accent: #b2f5fe;
+    --color-background: #fefbfc;
 }
 
 @layer base {
     body {
-        background: var(--background);
+        background-image: linear-gradient(
+            rgba(254, 251, 252, 0.75),
+            rgba(254, 251, 252, 0.75)
+        ),
+        url("https://clarelewisillustration.co.uk/wp-content/uploads/Final-Pattern-Snake-Jungle.webp");
         color: var(--text);
     }
 }
