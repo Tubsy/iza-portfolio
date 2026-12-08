@@ -1,34 +1,33 @@
 <x-layout>
-    <section id="about" class=" grid grid-cols-2 gap-4 sm:">
-        <div class="flex flex-row flex-nowrap content-center justify-content-center items-center">
-            <img
-                src="https://images.bonnier.cloud/files/ill/production/20250424103610/Hvorgamlekunnedinoerneblive-scaled.jpg"
-                class="rounded-full flex-grow-0 flex-shrink-0" alt="icon">
-        </div>
-        <div class="">
-            <p class="text-center text-pretty text-base">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam consectetur, odio at tincidunt lacinia,
-                justo neque pellentesque velit, a iaculis lectus urna vitae augue. Quisque ac orci ac dolor iaculis
-                cursus eget nec ligula. Integer vitae aliquam justo. Nam et ex vehicula, faucibus sapien vitae, pretium
-                urna. Sed blandit quam nec nisi luctus sodales. Suspendisse potenti. Sed pellentesque arcu pulvinar mi
-                fermentum convallis. Morbi mi sapien, commodo eu orci vel, varius iaculis dolor. Donec sagittis nisl
-                vitae neque posuere cursus quis in tortor.
-            </p>
-        </div>
-    </section>
+    <div class="mx-auto flex w-full max-w-6xl flex-col items-center gap-2.5">
+        <section id="about" class="grid grid-cols-1 items-center">
+            <div class="flex flex-row items-center gap-20">
+                <img
+                    src="https://file.garden/akKwbN_l8hKnlUCW/Iza%20website/icon.webp"
+                    class="rounded-full flex-grow-0 flex-shrink-0 w-87.5 h-87.5 border-8 border-secondary" alt="icon">
+                <div class="bg-secondary rounded-2xl min-h-40 w-90 p-2">
+                    <p class="text-pretty">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam consectetur, odio at tincidunt lacinia,
+                        justo neque pellentesque velit, a iaculis lectus urna vitae augue. Quisque ac orci ac dolor iaculis
+                        cursus eget nec ligula. Integer vitae aliquam justo. Nam et ex vehicula, faucibus sapien vitae,
+                    </p>
+                </div>
+            </div>
+        </section>
 
-    <section id="illustrations" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 justify-content-center">
-        @foreach ($images as $image)
-            <img
-                src="{{$image}}"
-                alt="meow"
-                class="aspect-square w-full object-cover"
-                oncontextmenu="return false;"
-            >
-        @endforeach
-    </section>
+        <section id="illustrations" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 justify-content-center">
+            @foreach ($images as $image)
+                <img
+                    src="{{$image}}"
+                    alt="meow"
+                    class="aspect-square w-full object-cover"
+                    oncontextmenu="return false;"
+                >
+            @endforeach
+        </section>
 
-    <section id="contact" class="">test</section>
-    blablabla
-    <hr class="border-t-3 text-secondary">
+        <section id="contact" class="">test</section>
+        blablabla
+        <hr class="border-t-3 text-secondary">
+    </div>
 </x-layout>
