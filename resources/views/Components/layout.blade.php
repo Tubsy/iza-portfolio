@@ -6,13 +6,15 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     @vite('resources/css/app.css')
     <link rel="icon" href="https://file.garden/akKwbN_l8hKnlUCW/Iza%20website/icon.webp">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400&display=swap">
 
     {{-- This is needed for mobile to work, however thinking of not including the mobile drop down? --}}
     <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
 </head>
 <body>
 
-<nav class="sticky top-0 z-50 bg-primary">
+<nav class="sticky top-0 z-50 bg-background shadow-md rounded-lg">
     <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
         <div class="relative flex h-16 items-center justify-between">
 {{--            <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">--}}
@@ -28,16 +30,12 @@
 {{--                    </svg>--}}
 {{--                </button>--}}
 {{--            </div>--}}
-            <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
-                <div class="flex items-center">
-                    <img src="https://file.garden/akKwbN_l8hKnlUCW/Iza%20website/icon.webp" alt="Logo" class="h-10 w-auto rounded-full border-2 border-white" />
-                </div>
-                <div class="hidden sm:ml-6 sm:block">
-                    <div class="flex space-x-4">
+            <div class="flex flex-1 items-center justify-center sm:items-stretch sm:justify-between">
+                <a href="#illustrations" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red bg-primary">Illustrations</a>
                         <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                        <a href="#home" aria-current="page" class="rounded-md px-3 py-2 text-base font-medium text-white hover:bg-white/10">Dashboard</a>
-                        <a href="#test" class="rounded-md px-3 py-2 text-base font-medium text-white hover:bg-white/10">Test</a>
-                    </div>
+                <div class="flex items-center gap-2.5 sm:justify-between">
+                    <a href="#about" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red ">About</a>
+                    <a href="#contact" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red bg-primary">Contact</a>
                 </div>
             </div>
         </div>

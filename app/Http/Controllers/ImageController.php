@@ -2,31 +2,40 @@
 
 namespace App\Http\Controllers;
 
+use Cloudinary\Api\Admin\AdminApi;
 use Illuminate\Support\Facades\Http;
 use Exception;
+use Cloudinary\Cloudinary;
+use Cloudinary\Configuration\Configuration;
+use Cloudinary\Tag\ImageTag;
 
 class ImageController extends Controller
 {
     public function index()
     {
-        $url = "https://cataas.com/api/cats?tags=cute&skip=0&limit=18";
 
-        $response = Http::get($url);
+        $config = new Configuration($_ENV['CLOUDINARY_URL']);
+        $cld = new Cloudinary($config);
 
-        if(!$response->successful()){
-            throw new Exception('Failed to retrieve image data');
+        $api = new AdminApi($config);
+
+
+        // when run command add images (php artisan serve)
+        $assets = $cld->searchApi()
+            ->expression('asset_folder="test"')
+            ->maxResults(10)
+            ->execute();
+
+        $images = [];
+
+
+        // Look at asset name & after that the key for viewing
+        foreach ($assets['resources'] as $asset) {
+            $images[] = (string) $cld
+                ->image($asset['public_id'])
+                ->deliveryType($asset['type']);
         }
 
-        $images = $response->json();
-
-        $imgarray = [];
-
-        foreach ($images as $img) {
-            $imgarray[] = [
-                'id' => $img['id'],
-                'imgUrl' => 'https://cataas.com/cat/' . $img['id'],
-            ];
-        }
-        return view('home', ['images' => $imgarray]);
+        return view('home', ['images' => $images]);
     }
 }
