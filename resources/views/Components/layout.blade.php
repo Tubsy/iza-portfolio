@@ -34,7 +34,7 @@
                 <a href="#illustrations" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red bg-primary">Illustrations</a>
                         <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
                 <div class="flex items-center gap-2.5 sm:justify-between">
-                    <a href="#about" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red ">About</a>
+                    <a href="#" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red ">About</a>
                     <a href="#contact" aria-current="page" class="rounded-2xl px-3 py-2 text-base font-medium text-text-red bg-primary">Contact</a>
                 </div>
             </div>

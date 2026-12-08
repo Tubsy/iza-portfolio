@@ -20,32 +20,32 @@
     body {
         background-color: var(--color-background);
         font-family: 'Fredoka', sans-serif;
+    }
 
-        h1 {
-            font-size: 36px;
-            font-weight: 600;
-        }
+    h1 {
+        font-size: 36px;
+        font-weight: 900;
+    }
 
-        h2 {
-            font-size: 24px;
-            font-weight: 600;
-        }
+    h2 {
+        font-size: 24px;
+        font-weight: 900;
+    }
 
-        h3 {
-            font-size: 20px;
-        }
+    h3 {
+        font-size: 20px;
+    }
 
-        h4 {
-            font-size: 16px;
-        }
+    h4 {
+        font-size: 16px;
+    }
 
-        h5 {
-            font-size: 14px;
-        }
+    h5 {
+        font-size: 14px;
+    }
 
-        p {
-            font-family: 'Roboto', sans-serif;
-            font-size: 14px;
-        }
+    p {
+        font-family: 'Roboto', sans-serif;
+        font-size: 14px;
     }
 }
