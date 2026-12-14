@@ -16,24 +16,20 @@
         <section id="illustrations" class="flex flex-col w-full text-center gap-7.5 mx-auto">
             <h1>Illustrations</h1>
 
-            <div class="w-full h-100 bg-primary">
+            <div class="w-full h-100 bg-primary rounded-2xl">
 
             </div>
         </section>
 
         <section id="" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 justify-content-center">
-            @foreach ($images as $image)
-                <img
-                    src="{{$image}}"
-                    alt="meow"
-                    class="aspect-square w-full object-cover"
-                    oncontextmenu="return false;"
-                >
-            @endforeach
+{{--            Illustrations go here! --}}
         </section>
 
-        <section id="contact" class="">test</section>
-        blablabla
-        <hr class="border-t-3 text-secondary">
+        <section id="contact" class="w-full h-55.5 justify-center bg-accent text-text-blue rounded-4xl flex flex-col gap-2.5 text-center">
+            <h2>Get in touch!</h2>
+
+        </section>
+
+
     </div>
 </x-layout>
