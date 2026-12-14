@@ -21,6 +21,9 @@
         background-color: var(--color-background);
         font-family: 'Fredoka', sans-serif;
         color: var(--color-text-red);
+        /* Tiny Star - https://www.cursors-4u.com/cursor/tiny-star */
+        cursor: url('https://cdn.cursors-4u.net/previews/tiny-star-5c7f5702-32.webp') 32 32, default !important;
+        /* End www.Cursors-4U.com Code */
     }
 
     h1 {
