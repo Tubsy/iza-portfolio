@@ -19,7 +19,7 @@
                 <h1>Illustrations</h1>
             </x-stars>
 
-            <div class="w-full h-100 bg-primary rounded-2xl">
+            <div class="w-full aspect-video bg-primary rounded-2xl">
 
             </div>
         </section>
@@ -28,14 +28,14 @@
 {{--            Illustrations go here! --}}
         </section>
 
-        <section id="contact" class="w-full h-55.5 justify-center bg-accent text-text-blue rounded-4xl flex flex-col gap-2.5 text-center">
+        <section id="contact" class="w-full min-h-55.5 px-4 py-8 justify-center bg-accent text-text-blue rounded-4xl flex flex-col gap-2.5 text-center">
             <h2>Get in touch!</h2>
             <div>
                 <p>Have any questions? Check out my socials or email me at:</p>
                 <h3 class="text-decoration-underline">emailhere@email.com</h3>
             </div>
 
-            <div class="flex flex-row justify-center gap-9">
+            <div class="flex flex-row justify-center gap-4 sm:gap-9">
 
                 <a href="https://Youtube.com" aria-label="Youtube" target="_blank">
                     <svg class="w-9 h-9 fill-text-text-blue hover:fill-[#4d64b3] transition-colors" fill="#110F34" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
